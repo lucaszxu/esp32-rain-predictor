@@ -1,0 +1,37 @@
+# --- Altium junk ---
+History/
+Project Logs for*/
+Project Outputs for*/
+__Previews/
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.LibPkgStructure
+*.$$$
+*.~*
+~$*
+
+# Keep the Gerbers/BOM you actually ordered (put them in hardware/fab/rev1/)
+!hardware/fab/
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Large raw data (link to source + download script instead) ---
+data/raw/
+*.csv
+
+# --- Firmware secrets & build output ---
+secrets.h
+.pio/
+build/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

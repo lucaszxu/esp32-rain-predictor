@@ -1,0 +1,31 @@
+Altium Designer Pick and Place Locations
+C:\Users\Public\Documents\Altium\Weather_PCB_Project\Pick Place for Weather_PCB_Project.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       25/11/26
+Time:       20:57
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+Designator Comment                          Layer    Footprint             Center-X(mil) Center-Y(mil) Rotation Description                                                                                            
+C1         100nF                            TopLayer CAPC0805(2012)145_M   2855.000      3475.000      180      "CAP 100nF 100V ±10% 0805 (2012 Metric) Thickness 1.45mm SMD"                                          
+C5         100nF                            TopLayer CAPC0805(2012)145_M   4750.000      3175.000      180      "CAP 100nF 100V ±10% 0805 (2012 Metric) Thickness 1.45mm SMD"                                          
+C6         100nF                            TopLayer CAPC0805(2012)145_M   5010.000      3370.000      180      "CAP 100nF 100V ±10% 0805 (2012 Metric) Thickness 1.45mm SMD"                                          
+U3         AP2112K-3.3TRG1                  TopLayer FP-SOT25-IPC_A        3610.000      2385.000      0        "IC REG LINEAR 3.3V 600MA SOT25"                                                                       
+U2         BME280                           TopLayer FP-BME280-MFG         4779.646      3353.386      0        "SENSOR PRESSURE HUMIDITY TEMP"                                                                        
+U1         ESP32-S3-WROOM-1-N16R8           TopLayer ESP32-S3-WROOM-1_EXP  3409.488      3195.394      0        Description                                                                                            
+SW1        B3W-1022                         TopLayer FP-B3W-1022-MFG       4015.000      3320.000      0        "SWITCH TACTILE SPST-NO 0.05A 24V"                                                                     
+R5         5.1k                             TopLayer RESC1608X55X25ML10T15 3355.000      2595.000      0        ""                                                                                                     
+R4         5.1k                             TopLayer RESC1608X55X25ML10T15 2875.000      2855.000      180      ""                                                                                                     
+R3         4.7k                             TopLayer RESC1608X55X25LL10T15 4949.409      3035.000      180      "Chip Resistor, 4.7 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric), RoHS, Tape and Reel"     
+R2         4.7k                             TopLayer RESC1608X55X25LL10T15 4850.000      3065.590      90       "Chip Resistor, 4.7 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric), RoHS, Tape and Reel"     
+R1         "Resistor 10k +/-1% 0603 100 mW" TopLayer RESC1608X55X25ML10T15 2830.000      3140.472      90       "Chip Resistor, 10 KOhm, +/- 1%, 01 W, -55 to 155 degC, 0603 (1608 Metric)"                            
+J2         USB4105-GF-A                     TopLayer USB4105_GCT           2748.602      2509.921      270      Description                                                                                            
+J1         B2B-PH-K-S(LF)(SN)               TopLayer JST-B2B-PH-K-S_V      3110.000      2348.347      180      "Male Header, Pitch 2 mm, 1 x 2 Position, Height 6 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk" 
+C7         1uF                              TopLayer FP-GJ821B-0_1-MFG     2840.000      2980.000      180      "CAP CER 1UF 50V X7R 0805"                                                                             
+C4         10uF                             TopLayer FP-CL21-IPC_A         2835.000      3325.000      180      "CL21 Series 0805 10uF 25V ±10% Tolerance X5R Multilayer Ceramic Chip Capacitor"                       
+C3         10uF                             TopLayer FP-CL21-IPC_A         3825.000      2380.000      270      "CL21 Series 0805 10uF 25V ±10% Tolerance X5R Multilayer Ceramic Chip Capacitor"                       
+C2         10uF                             TopLayer FP-CL21-IPC_A         3355.000      2375.000      90       "CL21 Series 0805 10uF 25V ±10% Tolerance X5R Multilayer Ceramic Chip Capacitor"                       

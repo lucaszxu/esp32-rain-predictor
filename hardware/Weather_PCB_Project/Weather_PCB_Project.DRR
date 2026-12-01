@@ -1,0 +1,19 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: Weather_PCB_Project.PcbDoc   11/25/2026  8:36:02 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : Weather_PCB_Project-RoundHoles-Plated.TXT
+ASCII Non-Plated RoundHoles File : Weather_PCB_Project-RoundHoles-NonPlated.TXT
+ASCII Plated SlotHoles File : Weather_PCB_Project-SlotHoles-Plated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.305mm)                                           Round             47        PTH        11.08inch (281.38mm)
+T2      24mil (0.61mm)                                            Slot              4         PTH        1.50inch (38.13mm)
+T3      39mil (1mm)                                               Round             6         PTH        1.89inch (48.05mm)
+T4      26mil (0.66mm)                                            Round             2         NPTH       0.23inch (5.78mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              59
+
+Total Processing Time (hh:mm:ss) : 00:00:00

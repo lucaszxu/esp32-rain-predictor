@@ -1,0 +1,9 @@
+G04:AMPARAMS|DCode=22|XSize=1.7071mm|YSize=0.6158mm|CornerRadius=0.3079mm|HoleSize=0mm|Usage=FLASHONLY|Rotation=0.000|XOffset=0mm|YOffset=0mm|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD22*
+21,1,1.7071,0.0000,0,0,0.0*
+21,1,1.0913,0.6158,0,0,0.0*
+1,1,0.6158,0.5457,0.0000*
+1,1,0.6158,-0.5457,0.0000*
+1,1,0.6158,-0.5457,0.0000*
+1,1,0.6158,0.5457,0.0000*
+%
