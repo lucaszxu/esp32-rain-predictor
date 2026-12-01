@@ -23,7 +23,6 @@ venv/
 
 # --- Large raw data (link to source + download script instead) ---
 data/raw/
-*.csv
 
 # --- Firmware secrets & build output ---
 secrets.h
