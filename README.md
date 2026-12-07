@@ -2,20 +2,16 @@
 
 A battery-powered ESP32-S3 + BME280 weather station designed to predict rain 6 hours ahead with a machine-learning model running on-device.
 
-!\[Rev 2 render](docs/rev2-render.png)
+![Rev 2 render](docs/rev2-render.png)
 
+*Current design: Rev 2*
 
-
-\*Current design: Rev 2
-
-
-
-* \[x] Schematic + 2-layer PCB designed in Altium
-* \[x] Rev 1 ordered from JLCPCB, **awaiting assembly**
-* \[ ] Board bring-up
-* \[ ] Firmware (sensor logging, on-device inference, deep sleep)
-* \[ ] Model trained on historical data and exported to C
-* \[ ] Field validation against real rainfall
+- [x] Schematic + 2-layer PCB designed in Altium
+- [x] Rev 1 ordered from JLCPCB, **awaiting assembly**
+- [ ] Board bring-up
+- [ ] Firmware (sensor logging, on-device inference, deep sleep)
+- [ ] Model trained on historical data and exported to C
+- [ ] Field validation against real rainfall
 
 ## Hardware
 
@@ -55,17 +51,7 @@ docs/       photos, diagrams
 
 ## PCB Layout
 
-
-
-!\[Rev 2 layout](docs/rev2-layout-2d.png)
-
-
-
-<details>
-
-<summary>Rev 1</summary>
-
-
+![Rev 2 layout](docs/rev2-layout-2d.png)
 
 #### Rev 2:
 
@@ -77,9 +63,8 @@ docs/       photos, diagrams
 * ESP32 antenna overhangs the board edge per Espressif's layout guidelines
 * Added functional labels and cleaned up component labels
 
-
+<details>
+<summary>Rev 1</summary>
 
 <img src="docs/rev1/board-render.png" width="60%">
-
 </details>
-
