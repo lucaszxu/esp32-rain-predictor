@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
-PCB File : C:\Users\Lucas\repos\esp32-rain-predictor\hardware\Weather_PCB_Project\Weather_PCB_Project.PcbDoc
-Date     : 12/1/2026
-Time     : 6:14:14 PM
+PCB File : C:\Users\Public\Documents\Altium\Weather_PCB_Project\Weather_PCB_Project.PcbDoc
+Date     : 11/25/2026
+Time     : 10:20:28 PM
 
 Processing Rule : Clearance Constraint (Gap=6mil) (All),(All)
 Rule Violations :0
@@ -16,9 +16,6 @@ Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
 Rule Violations :0
 
 Processing Rule : Width Constraint (Min=10mil) (Max=10mil) (Preferred=10mil) (All)
-Rule Violations :0
-
-Processing Rule : Width Constraint (Min=10mil) (Max=629.921mil) (Preferred=15.748mil) (InNet('3V3'))
 Rule Violations :0
 
 Processing Rule : Routing Topology Rule(Topology=Shortest) (All)

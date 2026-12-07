@@ -34,3 +34,5 @@ build/
 Thumbs.db
 desktop.ini
 .vscode/
+
+hardware/Weather_PCB_Project/*.pdf
